@@ -166,7 +166,7 @@ export default function LandingPage() {
         e.currentTarget.style.boxShadow = "0 4px 10px rgba(1,140,203,0.25)";
       }}
     >
-      Login
+      Login2
     </div>
   </div>
 </nav>
